@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111013" />
+    <meta name="description" content="مفاجأة صغيرة صُمّمت بمحبة لـ Lolo." />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>A little surprise for Lolo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Alexandria:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient--one" aria-hidden="true"></div>
+    <div class="ambient ambient--two" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <main>
+      <section class="gate" id="gate" aria-labelledby="gate-title">
+        <div class="gate__stars" aria-hidden="true"><i>✦</i><i>✧</i><i>·</i><i>✧</i><i>✦</i></div>
+        <div class="gate-card">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36"><path d="M18 30s-13-7.8-13-17a7.2 7.2 0 0 1 13-4.5A7.2 7.2 0 0 1 31 13c0 9.2-13 17-13 17Z" /></svg>
+          </div>
+          <span class="eyebrow">MADE WITH LOVE <span class="eyebrow-dot">·</span> FOR ONE PERSON</span>
+          <h1 id="gate-title">A little surprise<br /><em>for you, Lolo.</em></h1>
+          <p class="gate-copy">فيه شيء صغير مستنيكِ هنا</p>
+          <form class="password-form" id="passwordForm">
+            <label class="sr-only" for="passwordInput">كلمة المرور</label>
+            <div class="input-wrap">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>
+              <input id="passwordInput" type="password" placeholder="اكتبي كلمة المرور" autocomplete="off" required />
+              <button class="toggle-password" id="togglePassword" type="button" aria-label="إظهار كلمة المرور" title="إظهار كلمة المرور">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+              </button>
+            </div>
+            <button class="unlock-button" type="submit">
+              <span>افتحي المفاجأة</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5"/></svg>
+            </button>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+          </form>
+          <div class="gate-foot"><span class="tiny-heart">♥</span> خذي نفسًا عميقًا… واستعدّي لابتسامة صغيرة</div>
+        </div>
+        <div class="gate-bottom"><span>JUST BETWEEN US</span><span class="gate-bottom-line"></span><span>EST. WITH LOVE</span></div>
+      </section>
+
+      <section class="surprise" id="surprise" hidden aria-label="المفاجأة">
+        <header class="topbar">
+          <a class="wordmark" href="#home" aria-label="بداية الصفحة"><span class="wordmark-heart">♥</span> for Lolo</a>
+          <div class="topbar-note"><span class="live-dot"></span> A LITTLE LOVE LETTER</div>
+          <button class="topbar-music" type="button" id="topMusicButton" aria-label="تشغيل الموسيقى" title="تشغيل أو إيقاف الموسيقى">
+            <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span id="topMusicLabel">الموسيقى</span>
+          </button>
+        </header>
+
+        <section class="hero" id="home" tabindex="-1">
+          <div class="hero-orbit hero-orbit--one" aria-hidden="true"></div>
+          <div class="hero-orbit hero-orbit--two" aria-hidden="true"></div>
+          <span class="hero-kicker"><span class="kicker-line"></span> A SMALL THING, JUST FOR YOU <span class="kicker-line"></span></span>
+          <h2 class="hero-title">Lolo<span class="hero-comma">,</span><span class="hero-sparkle">✦</span></h2>
+          <p class="typing-line" hidden><span id="typedMessage"></span><span class="typing-caret" aria-hidden="true">|</span></p>
+          <a class="scroll-cue" href="#letter"><span>انزلي بإيدك اليمين</span><span class="scroll-cue-arrow">↓</span></a>
+          <span class="hero-deco hero-deco--left" aria-hidden="true">✳</span>
+          <span class="hero-deco hero-deco--right" aria-hidden="true">♡</span>
+        </section>
+
+        <section class="letter section-shell" id="letter" aria-labelledby="letter-title">
+          <div class="section-index"><span>01</span><span class="index-rule"></span><span>THE LETTER</span></div>
+          <article class="letter-card reveal">
+            <div class="letter-card__top"><span class="letter-stamp">A NOTE<br />FOR YOU</span><span class="letter-heart" aria-hidden="true">♡</span></div>
+            <p class="letter-overline">كلمات من القلب</p>
+            <h2 id="letter-title">بصي هنا وانتي نازلة</h2>
+            <p class="letter-text" id="longMessage"></p>
+            <div class="letter-signoff"><span>بكل الحب</span><span class="signoff-line"></span><span class="signoff-heart">♥</span></div>
+            <span class="letter-watermark" aria-hidden="true">L</span>
+          </article>
+        </section>
+
+        <section class="memories section-shell" id="memories" aria-labelledby="memories-title">
+          <div class="section-index"><span>02</span><span class="index-rule"></span><span>OUR LITTLE GALLERY</span></div>
+          <div class="memories-heading reveal">
+            <div><h2 id="memories-title">شوية حاجات كده</h2></div>
+          </div>
+          <div class="gallery-empty reveal" id="galleryGrid" aria-label="مساحة الصور والفيديوهات">
+            <div class="empty-frames" aria-hidden="true">
+              <span class="empty-frame empty-frame--back"><i>♡</i></span>
+              <span class="empty-frame empty-frame--front"><i>▶</i></span>
+            </div>
+            <p class="section-overline">YOUR MOMENTS, YOUR WAY</p>
+            <h3>مساحة لصورنا وفيديوهاتنا</h3>
+            <p class="gallery-empty-copy">اللحظات اللي تختاريها هتكون هنا ♡</p>
+          </div>
+        </section>
+
+        <section class="music-section section-shell" aria-labelledby="music-title">
+          <div class="section-index"><span>03</span><span class="index-rule"></span><span>A SONG FOR THE MOMENT</span></div>
+          <div class="music-card reveal">
+            <div class="record-art" aria-hidden="true"><span class="record-label">♡</span><span class="record-center"></span></div>
+            <div class="music-copy"><p class="section-overline">PRESS PLAY, WHEN YOU'RE READY</p><h2 id="music-title">للموسيقى حكاية أيضًا</h2><p id="musicStatus">ستكون أغنيتكِ المفضّلة رفيقة هذه اللحظة.</p></div>
+            <div class="music-controls">
+              <button class="play-button" id="playButton" type="button" aria-label="تشغيل الموسيقى" disabled><span class="play-icon">▶</span><span class="pause-icon">Ⅱ</span></button>
+              <label class="volume-control" for="volumeSlider"><span aria-hidden="true">⌁</span><input id="volumeSlider" type="range" min="0" max="1" step="0.01" value="0.6" aria-label="مستوى الصوت" /></label>
+            </div>
+          </div>
+          <audio id="backgroundMusic" preload="none" loop></audio>
+        </section>
+
+        <footer class="footer">
+          <span class="footer-flourish" aria-hidden="true">✳</span>
+          <span class="footer-heart" aria-hidden="true">♥</span>
+          <span class="footer-note">A LITTLE SURPRISE FOR LOLO</span>
+        </footer>
+      </section>
+    </main>
+
+    <dialog class="lightbox" id="lightbox" aria-label="معاينة الصورة">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="إغلاق">×</button>
+      <img id="lightboxImage" src="" alt="" />
+      <video id="lightboxVideo" controls playsinline hidden></video>
+      <p id="lightboxCaption"></p>
+    </dialog>
+    <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+  </body>
+</html>
